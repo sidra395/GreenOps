@@ -1,0 +1,15 @@
+Experiment name: 20110403_thr_mmt_0.8
+Number of hosts: 800
+Number of VMs: 1463
+Energy consumption: 268.37 kWh
+Number of VM migrations: 36577
+SLA: 0.00322%
+SLA perf degradation due to migration: 0.07%
+SLA time per active host: 4.95%
+Overall SLA violation: 0.07%
+Average SLA violation: 10.12%
+Number of host shutdowns: 7807
+Mean time before a host shutdown: 978.45 sec
+StDev time before a host shutdown: 3265.37 sec
+Mean time before a VM migration: 13.90 sec
+StDev time before a VM migration: 6.42 sec

@@ -1,0 +1,110 @@
+[
+ {
+  "day": "20110303",
+  "policy": "lr",
+  "cs_energy": 167.83,
+  "our_energy": 170.00964943819557,
+  "cs_migs": 27649.0,
+  "our_migs": 27649,
+  "cs_slatah": 5.72,
+  "our_slatah": 5.138782568274261,
+  "cs_pdm": 0.08,
+  "our_pdm": 0.06293735142600691
+ },
+ {
+  "day": "20110303",
+  "policy": "mad",
+  "cs_energy": 189.79,
+  "our_energy": 191.60088096231829,
+  "cs_migs": 27781.0,
+  "our_migs": 27781,
+  "cs_slatah": 5.09,
+  "our_slatah": 4.354308660473483,
+  "cs_pdm": 0.07,
+  "our_pdm": 0.05743199086410633
+ },
+ {
+  "day": "20110303",
+  "policy": "thr",
+  "cs_energy": 198.08,
+  "our_energy": 199.81330672203032,
+  "cs_migs": 27728.0,
+  "our_migs": 27728,
+  "cs_slatah": 5.0,
+  "our_slatah": 4.361508368928967,
+  "cs_pdm": 0.07,
+  "our_pdm": 0.05997151823964532
+ },
+ {
+  "day": "20110306",
+  "policy": "lr",
+  "cs_energy": 127.98,
+  "our_energy": 130.45494593397143,
+  "cs_migs": 21661.0,
+  "our_migs": 21661,
+  "cs_slatah": 5.99,
+  "our_slatah": 5.485121357620102,
+  "cs_pdm": 0.08,
+  "our_pdm": 0.06416381357982127
+ },
+ {
+  "day": "20110306",
+  "policy": "mad",
+  "cs_energy": 145.85,
+  "our_energy": 147.82253784343249,
+  "cs_migs": 22129.0,
+  "our_migs": 22129,
+  "cs_slatah": 5.4,
+  "our_slatah": 4.666811232449295,
+  "cs_pdm": 0.08,
+  "our_pdm": 0.061648380210172396
+ },
+ {
+  "day": "20110306",
+  "policy": "thr",
+  "cs_energy": 150.7,
+  "our_energy": 152.69635825383352,
+  "cs_migs": 21575.0,
+  "our_migs": 21575,
+  "cs_slatah": 5.21,
+  "our_slatah": 4.599227635666187,
+  "cs_pdm": 0.08,
+  "our_pdm": 0.060230948292619914
+ },
+ {
+  "day": "20110309",
+  "policy": "lr",
+  "cs_energy": 139.4,
+  "our_energy": 141.58784635875637,
+  "cs_migs": 24239.0,
+  "our_migs": 24239,
+  "cs_slatah": 6.31,
+  "our_slatah": 5.832089492904356,
+  "cs_pdm": 0.08,
+  "our_pdm": 0.06118980923733399
+ },
+ {
+  "day": "20110309",
+  "policy": "mad",
+  "cs_energy": 159.27,
+  "our_energy": 161.22239860656333,
+  "cs_migs": 23353.0,
+  "our_migs": 23353,
+  "cs_slatah": 5.09,
+  "our_slatah": 4.455379921762886,
+  "cs_pdm": 0.07,
+  "our_pdm": 0.05224673718931145
+ },
+ {
+  "day": "20110309",
+  "policy": "thr",
+  "cs_energy": 162.2,
+  "our_energy": 164.14470779359362,
+  "cs_migs": 23376.0,
+  "our_migs": 23376,
+  "cs_slatah": 5.26,
+  "our_slatah": 4.660589204589206,
+  "cs_pdm": 0.07,
+  "our_pdm": 0.056309923216853956
+ }
+]

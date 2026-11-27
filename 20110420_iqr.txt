@@ -1,0 +1,15 @@
+Experiment name: 20110420_iqr_mmt_1.5
+Number of hosts: 800
+Number of VMs: 1033
+Energy consumption: 160.12 kWh
+Number of VM migrations: 23806
+SLA: 0.00460%
+SLA perf degradation due to migration: 0.08%
+SLA time per active host: 5.65%
+Overall SLA violation: 0.09%
+Average SLA violation: 10.34%
+Number of host shutdowns: 4974
+Mean time before a host shutdown: 1032.82 sec
+StDev time before a host shutdown: 2682.00 sec
+Mean time before a VM migration: 15.34 sec
+StDev time before a VM migration: 7.36 sec

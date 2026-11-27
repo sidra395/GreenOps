@@ -1,0 +1,15 @@
+Experiment name: 20110411_lrr_mmt_1.2
+Number of hosts: 800
+Number of VMs: 1233
+Energy consumption: 182.24 kWh
+Number of VM migrations: 31785
+SLA: 0.00511%
+SLA perf degradation due to migration: 0.08%
+SLA time per active host: 6.25%
+Overall SLA violation: 0.17%
+Average SLA violation: 9.63%
+Number of host shutdowns: 5702
+Mean time before a host shutdown: 1016.65 sec
+StDev time before a host shutdown: 2374.45 sec
+Mean time before a VM migration: 15.38 sec
+StDev time before a VM migration: 7.55 sec

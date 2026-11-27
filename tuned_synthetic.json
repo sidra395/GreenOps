@@ -1,0 +1,83 @@
+{
+ "FF-THR": {
+  "config": {
+   "cls": "ff",
+   "up": 0.8,
+   "low": 0.1
+  },
+  "objective": 58.112237746232104,
+  "feasible": true,
+  "n_configs": 48,
+  "n_feasible": 29
+ },
+ "GreenOps-SLA": {
+  "config": {
+   "cls": "sla",
+   "cap": 0.8,
+   "trig": 0.85,
+   "cool": 12,
+   "low": 0.25,
+   "hold": 1,
+   "k": 0.0
+  },
+  "objective": 54.61052118569066,
+  "feasible": true,
+  "n_configs": 324,
+  "n_feasible": 300
+ },
+ "IQR-MMT": {
+  "config": {
+   "cls": "bel",
+   "kind": "iqr",
+   "p": 5
+  },
+  "objective": 77.8763069242835,
+  "feasible": true,
+  "n_configs": 18,
+  "n_feasible": 9
+ },
+ "LR-MMT": {
+  "config": {
+   "cls": "bel",
+   "kind": "lr",
+   "p": 1.25
+  },
+  "objective": 61.304312540612145,
+  "feasible": true,
+  "n_configs": 21,
+  "n_feasible": 12
+ },
+ "LRR-MMT": {
+  "config": {
+   "cls": "bel",
+   "kind": "lrr",
+   "p": 1.25
+  },
+  "objective": 61.35903812611634,
+  "feasible": true,
+  "n_configs": 21,
+  "n_feasible": 12
+ },
+ "MAD-MMT": {
+  "config": {
+   "cls": "bel",
+   "kind": "mad",
+   "p": 12
+  },
+  "objective": 82.33403829251668,
+  "feasible": true,
+  "n_configs": 19,
+  "n_feasible": 6
+ },
+ "THR-MMT": {
+  "config": {
+   "cls": "bel",
+   "kind": "thr",
+   "p": 0.8
+  },
+  "objective": 62.020367252131315,
+  "feasible": true,
+  "n_configs": 9,
+  "n_feasible": 5
+ }
+}
